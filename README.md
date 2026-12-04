@@ -28,3 +28,15 @@ This repository contains my solutions to LeetCode problems as I learn and improv
 
 Learning, solving, and improving one problem at a time!
 
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/SanjanaVodela/LeetCode-Solutions/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/SanjanaVodela/LeetCode-Solutions/tree/master/0001-two-sum) |
+<!---LeetCode Topics End-->
